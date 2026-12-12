@@ -60,12 +60,17 @@ git diff --no-index tests ../ejemplo/tests                                   # t
 git diff --no-index tests/test_agente.py ../ejemplo/tests/test_agente.py     # un archivo
 ```
 
-**¿Quieres empezar de nuevo?**
+**¿Quieres empezar de nuevo?** Tienes dos opciones:
 
 ```bash
-git restore --source main tests/test_agente.py   # un archivo vuelve a su estado original
-git switch -c intento-2 main                     # una rama nueva desde cero (tu rama anterior se conserva)
+# Opción A: un solo archivo vuelve a su estado original
+git restore --source main tests/test_agente.py
+
+# Opción B: una rama nueva desde cero (tu rama anterior se conserva)
+git switch -c intento-2 main
 ```
+
+Antes de la opción B, guarda tus cambios con un commit (o descártalos con `git restore .`): git no cambia de rama si hay cambios sin guardar que se perderían.
 
 ## Orden sugerido
 

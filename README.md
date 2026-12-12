@@ -66,3 +66,7 @@ pytest
 Verás todo en rojo. Tu misión: ponerlo en verde. 🟢
 
 El [README del ejercicio](ejercicio/README.md) explica cómo avanzar test a test, guardar tu progreso con commits y comparar con la solución.
+
+## Licencia
+
+Este proyecto se distribuye bajo la [licencia MIT](LICENSE): puedes usarlo, copiarlo y adaptarlo libremente, incluso en tus propios cursos, siempre que mantengas el aviso de autoría.

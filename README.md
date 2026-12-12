@@ -50,7 +50,7 @@ Solo necesitas Python 3.10 o superior y git.
 | Camino                         | Para quién                                                     | Cómo                                                                                  |
 | ------------------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | **Plantilla** (recomendado)    | Tienes cuenta en GitHub y quieres guardar tu progreso en la nube | Pulsa **Use this template → Create a new repository** y luego clona tu copia          |
-| **Clonar directamente**        | Solo quieres practicar en tu computador                        | `git clone <url-de-este-repositorio>`                                                 |
+| **Clonar directamente**        | Solo quieres practicar en tu computador                        | `git clone https://github.com/cristiancitofx/wks-how-to-py-test.git`                                                 |
 
 **2. Prepara el ejercicio y crea tu rama de trabajo:**
 

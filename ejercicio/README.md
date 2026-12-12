@@ -92,3 +92,35 @@ Antes de la opción B, guarda tus cambios con un commit (o descártalos con `git
 ## Comprueba que tu test detecta errores
 
 Un test en verde no basta: debe fallar cuando el código está mal. Cuando termines un test, rompe a propósito el código que prueba (por ejemplo, cambia `a + b` por `a - b` en `src/calculadora.py`) y confirma que tu test se pone en **rojo**. Después deshaz el cambio.
+
+## Cómo usar un asistente de IA para aprender
+
+Puedes resolver el ejercicio con ayuda de Claude, Copilot u otro asistente. Úsalo como **tutor**, no para que escriba los tests por ti: si los escribe él, el ejercicio queda en verde, pero no habrás aprendido a hacerlo.
+
+El repositorio incluye un [`AGENTS.md`](../AGENTS.md) que les indica a los asistentes que te guíen con pistas en lugar de darte la solución.
+
+**Una buena forma de trabajar:**
+
+1. Intenta el test por tu cuenta.
+2. Si te trabas, pide una **pista**, no la solución.
+3. Cuando termines, pide una **revisión** de tu test.
+4. **Rompe el código** para confirmar que tu test se pone en rojo.
+5. Al final, compara con [`../ejemplo/`](../ejemplo/).
+
+**Ejemplos de lo que puedes pedirle:**
+
+| Para…                       | Pídele algo como…                                                      |
+| --------------------------- | ---------------------------------------------------------------------- |
+| Resolver un error de entorno | *"pytest me da `ModuleNotFoundError: calculadora`, ¿qué pasa?"*        |
+| Entender el enunciado       | *"¿Qué tengo que verificar en `test_el_prompt_incluye_el_ticket`?"*    |
+| Destrabarte                 | *"Dame una pista para el test de dividir por cero, sin la solución"*   |
+| Leer un fallo               | *"Explícame esta salida de pytest, ¿qué significa la línea con `E`?"*  |
+| Revisar tu trabajo          | *"Revisa mi test: ¿verifica de verdad el comportamiento del docstring?"* |
+| Ir más allá                 | *"¿Qué otros casos borde debería probar en `clasificar_ticket`?"*      |
+| Comparar con la solución    | *"Compara mi `test_agente.py` con el de `../ejemplo/` y explícame las diferencias"* |
+
+**Evita:**
+
+- Pedir "escribe todos los tests del ejercicio".
+- Aceptar un test que no sabrías explicar línea por línea.
+- Saltarte el rojo: si nunca viste fallar tu test, no sabes si detecta algo.

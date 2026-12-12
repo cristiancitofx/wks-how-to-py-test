@@ -44,7 +44,7 @@ tu código, sabrás al instante si algo se rompió.
 
 | Paso | Qué haces                                                                  |
 | ---- | -------------------------------------------------------------------------- |
-| 1️⃣   | **Aprende** con la [guía](guia-testing-pytest.md)                          |
+| 1️⃣   | **Aprende** con la guía [*Testea como un profesional*](guia-testing-pytest.md) |
 | 2️⃣   | **Practica** en [`ejercicio/`](ejercicio/): 14 tests te esperan en rojo 🔴 |
 | 3️⃣   | **Llévalos a verde** 🟢 y compara con la [solución](ejemplo/)              |
 

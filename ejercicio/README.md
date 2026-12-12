@@ -7,7 +7,7 @@
 
 # Ejercicio: lleva los tests de rojo a verde 🔴→🟢
 
-Practica lo aprendido en [la guía](../guia-testing-pytest.md) escribiendo los tests tú mismo. La solución está en [`../ejemplo/`](../ejemplo/).
+Practica lo aprendido en la guía [*Testea como un profesional*](../guia-testing-pytest.md) escribiendo los tests tú mismo. La solución está en [`../ejemplo/`](../ejemplo/).
 
 ## Qué viene listo y qué debes escribir
 

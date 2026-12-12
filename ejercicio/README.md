@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/snsi-horizontal-oscuro.png">
+    <img src="../assets/snsi-horizontal-color.png" alt="SNSI – San Nicolás Servicios de Ingeniería" width="240">
+  </picture>
+</p>
+
 # Ejercicio – Testea como un profesional
 
 Practica lo aprendido en [la guía](../guia-testing-pytest.md) escribiendo los tests tú mismo. La solución está en [`../ejemplo/`](../ejemplo/).

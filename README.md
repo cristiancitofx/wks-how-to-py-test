@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snsi-horizontal-oscuro.png">
+    <img src="assets/snsi-horizontal-color.png" alt="SNSI – San Nicolás Servicios de Ingeniería" width="360">
+  </picture>
+</p>
+
 # Testea como un profesional: pytest de cero a agentes con LLM
 
 ***Con TDD y SDD: escribe primero el test, deja que la especificación guíe el código***

@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# Ejercicio – Testea como un profesional
+# Ejercicio: lleva los tests de rojo a verde 🔴→🟢
 
 Practica lo aprendido en [la guía](../guia-testing-pytest.md) escribiendo los tests tú mismo. La solución está en [`../ejemplo/`](../ejemplo/).
 

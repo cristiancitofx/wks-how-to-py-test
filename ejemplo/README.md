@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# Solución – Testea como un profesional
+# Solución: los tests en verde 🟢
 
 Código completo de los ejemplos de [la guía](../guia-testing-pytest.md), listo para ejecutar. Es la **solución** del ejercicio de [`../ejercicio/`](../ejercicio/): úsala para comparar cuando termines o si te quedas atascado.
 
